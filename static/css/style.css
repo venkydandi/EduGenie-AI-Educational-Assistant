@@ -7,6 +7,8 @@
     --primary-light: rgba(37, 99, 235, 0.1);
     --secondary: #0f172a;
     --background: #f8fafc;
+    --glow-1: rgba(37, 99, 235, 0.05);
+    --glow-2: rgba(99, 102, 241, 0.05);
     --card-bg: rgba(255, 255, 255, 0.85);
     --card-border: rgba(226, 232, 240, 0.8);
     --text-main: #0f172a;
@@ -30,6 +32,8 @@
     --primary-light: rgba(59, 130, 246, 0.15);
     --secondary: #f8fafc;
     --background: #090d16;
+    --glow-1: rgba(59, 130, 246, 0.12);
+    --glow-2: rgba(99, 102, 241, 0.12);
     --card-bg: rgba(15, 23, 42, 0.85);
     --card-border: rgba(51, 65, 85, 0.5);
     --text-main: #f1f5f9;
@@ -51,6 +55,10 @@
 body {
     font-family: 'Inter', sans-serif;
     background-color: var(--background);
+    background-image: 
+        radial-gradient(at 0% 0%, var(--glow-1) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, var(--glow-2) 0px, transparent 50%);
+    background-attachment: fixed;
     color: var(--text-main);
     line-height: 1.6;
     min-height: 100vh;
