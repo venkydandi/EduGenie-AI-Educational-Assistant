@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+
+{% block title %}EduGenie AI - Smart Learning Assistant{% endblock %}
+
+{% block content %}
+<!-- Hero Presentation Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Accelerate Your Learning with EduGenie AI</h1>
+        <p>Your premium personal study assistant. Ask complex questions, generate instant quizzes, summarize lengthy lecture notes, and get structured custom learning roadmaps tailored just for you.</p>
+        <div class="hero-actions">
+            <a href="/chat" class="btn btn-primary">Start Chatting <i class="fas fa-arrow-right"></i></a>
+            <a href="/quiz" class="btn btn-secondary">Try a Quiz</a>
+        </div>
+    </div>
+    <div class="hero-illustration">
+        <div class="illustration-card glass-panel">
+            <div style="text-align: center; padding: 2rem;">
+                <i class="fas fa-brain" style="font-size: 5rem; color: var(--primary); margin-bottom: 1.5rem; animation: heartbeat 2s infinite;"></i>
+                <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Intelligent Companion</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">Processing questions using advanced Gemini LLMs</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Showcase Section -->
+<section class="stats-section glass-panel">
+    <div>
+        <div class="stat-number">99.4%</div>
+        <div class="stat-label">Accuracy Rate</div>
+    </div>
+    <div>
+        <div class="stat-number">250K+</div>
+        <div class="stat-label">Questions Solved</div>
+    </div>
+    <div>
+        <div class="stat-number">4.9/5</div>
+        <div class="stat-label">Student Rating</div>
+    </div>
+    <div>
+        <div class="stat-number">&lt; 1.5s</div>
+        <div class="stat-label">Response Time</div>
+    </div>
+</section>
+
+<!-- Feature Selection Grid -->
+<section class="features-title">
+    <h2>Powerful Educational Features</h2>
+    <p style="color: var(--text-muted);">Explore a full suite of AI capabilities designed to boost academic success</p>
+</section>
+
+<div class="features-grid">
+    <!-- Feature 1: Chat -->
+    <div class="feature-card glass-panel">
+        <div class="feature-icon"><i class="fas fa-comment-dots"></i></div>
+        <h3>Interactive AI Chat</h3>
+        <p>Ask anything and get a direct answer, detailed conceptual breakdown, real-life examples, and key takeaway bullet points.</p>
+        <a href="/chat" class="feature-link">Open Chat <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Feature 2: Explainer -->
+    <div class="feature-card glass-panel">
+        <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
+        <h3>Concept Explainer</h3>
+        <p>Break down complex topics at three learning levels: Simple (for kids), Medium (for college students), and Advanced (for experts).</p>
+        <a href="/explain" class="feature-link">Explain Concept <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Feature 3: Quiz -->
+    <div class="feature-card glass-panel">
+        <div class="feature-icon"><i class="fas fa-clipboard-question"></i></div>
+        <h3>Quiz Generator</h3>
+        <p>Instantly design 10-question multiple choice quizzes on any subject with timers, progress tracking, and instant corrections.</p>
+        <a href="/quiz" class="feature-link">Generate Quiz <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Feature 4: Summarizer -->
+    <div class="feature-card glass-panel">
+        <div class="feature-icon"><i class="fas fa-file-invoice"></i></div>
+        <h3>Text Summarizer</h3>
+        <p>Paste notes, essays, or chapters to generate brief summaries, bulleted insights, and auto-extracted academic keywords.</p>
+        <a href="/summary" class="feature-link">Summarize Notes <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Feature 5: Recommendations -->
+    <div class="feature-card glass-panel">
+        <div class="feature-icon"><i class="fas fa-route"></i></div>
+        <h3>Personalized Roadmaps</h3>
+        <p>Generate curated curriculums containing books, online courses, estimated study times, and step-by-step learning schedules.</p>
+        <a href="/recommend" class="feature-link">Get Roadmap <i class="fas fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Feature 6: Study Planner -->
+    <div class="feature-card glass-panel">
+        <div class="feature-icon"><i class="fas fa-calendar-check"></i></div>
+        <h3>AI Study Planner</h3>
+        <p>Organize exams, homework schedules, and project milestones using structured timelines generated automatically.</p>
+        <a href="/recommend" class="feature-link">Plan Studies <i class="fas fa-chevron-right"></i></a>
+    </div>
+</div>
+
+<!-- Testimonials Carousel Placeholder / Grid -->
+<section class="features-title">
+    <h2>Loved by Students Worldwide</h2>
+    <p style="color: var(--text-muted);">See how students are using EduGenie to boost their learning productivity</p>
+</section>
+
+<div class="features-grid" style="margin-bottom: 5rem;">
+    <div class="glass-panel" style="padding: 2rem;">
+        <p style="font-style: italic; color: var(--text-muted); margin-bottom: 1rem;">"The Concept Explainer is a lifesaver. I set it to 'Simple' to understand quantum physics basics, then 'Advanced' to prep for my college finals."</p>
+        <h4 style="font-weight: 700;">Sarah Jenkins</h4>
+        <span style="font-size: 0.8rem; color: var(--primary);">Physics Major, MIT</span>
+    </div>
+    <div class="glass-panel" style="padding: 2rem;">
+        <p style="font-style: italic; color: var(--text-muted); margin-bottom: 1rem;">"Using the Quiz Generator before exams has completely changed how I study. Getting instant, detailed explanations for wrong answers is huge."</p>
+        <h4 style="font-weight: 700;">Marcus K.</h4>
+        <span style="font-size: 0.8rem; color: var(--primary);">Medical Student, Stanford</span>
+    </div>
+</div>
+
+<!-- FAQ Accordion -->
+<section class="faq-section">
+    <div class="faq-title">
+        <h2>Frequently Asked Questions</h2>
+    </div>
+    
+    <div class="faq-item">
+        <button class="faq-question">
+            How does EduGenie explain concepts?
+            <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+            EduGenie uses custom educational prompts powered by Google Gemini API. It adapts language structures, vocabulary, and analogies dynamically based on simple, medium, or advanced complexity choices.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            Can I generate quizzes on any subject?
+            <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+            Yes! You can enter any topic (e.g., "Organic Chemistry", "Medieval History", "Python Programming") and the AI will build multiple choice questions with detailed explanations for correct and incorrect answers.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            How does the Text Summarizer work?
+            <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+            EduGenie utilizes a dual AI engine. You can choose to summarize using the local LaMini-Flan-T5 model running on our server, or the cloud-based Google Gemini model. Both process your text to identify core keywords and bullet points.
+        </div>
+    </div>
+</section>
+
+<style>
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
+</style>
+{% endblock %}

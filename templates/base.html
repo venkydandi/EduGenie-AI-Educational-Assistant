@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}EduGenie AI - Intelligent Educational Assistant{% endblock %}</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="EduGenie is an AI-powered educational platform helping students learn via question answering, summarized notes, adaptive quizzes, and roadmap tracking.">
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <!-- API Key Warning Banner if not configured -->
+    {% if not gemini_configured %}
+    <div class="alert-banner">
+        <i class="fas fa-exclamation-triangle"></i>
+        <span><strong>API Key Missing:</strong> Gemini AI features are disabled. Please add <code>GEMINI_API_KEY</code> to your <code>.env</code> file.</span>
+    </div>
+    {% endif %}
+
+    <!-- Top Navigation Header -->
+    <header>
+        <nav class="navbar">
+            <a href="/" class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>EduGenie</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="/" class="nav-link {% if request.url.path == '/' %}active{% endif %}">Home</a></li>
+                <li><a href="/chat" class="nav-link {% if request.url.path == '/chat' %}active{% endif %}">AI Chat</a></li>
+                <li><a href="/quiz" class="nav-link {% if request.url.path == '/quiz' %}active{% endif %}">Quiz Generator</a></li>
+                <li><a href="/summary" class="nav-link {% if request.url.path == '/summary' %}active{% endif %}">Summarizer</a></li>
+                <li><a href="/explain" class="nav-link {% if request.url.path == '/explain' %}active{% endif %}">Concept Explainer</a></li>
+                <li><a href="/recommend" class="nav-link {% if request.url.path == '/recommend' %}active{% endif %}">Recommendations</a></li>
+                <li><a href="/about" class="nav-link {% if request.url.path == '/about' %}active{% endif %}">About</a></li>
+                <li><a href="/contact" class="nav-link {% if request.url.path == '/contact' %}active{% endif %}">Contact</a></li>
+            </ul>
+
+            <div class="controls-container">
+                <!-- Theme switch button -->
+                <button id="themeToggleBtn" class="btn-toggle" aria-label="Toggle light/dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Dynamic Content Wrapper -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Global Footer -->
+    <footer>
+        <ul class="footer-links">
+            <li><a href="/about" class="footer-link">About Us</a></li>
+            <li><a href="/contact" class="footer-link">Contact</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms of Service</a></li>
+            <li><a href="https://github.com" target="_blank" class="footer-link"><i class="fab fa-github"></i> GitHub</a></li>
+        </ul>
+        <p>&copy; 2026 EduGenie AI Educational Platform. All rights reserved.</p>
+    </footer>
+
+    <!-- Global Main JS -->
+    <script src="/static/js/main.js"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local configuration and environment variables
+.env
+.env*.local
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Git metadata
+.git/
+.gitignore
+
+# IDE config files
+.vscode/
+.idea/
+
+# Local cache paths
+.cache/
+.huggingface/
